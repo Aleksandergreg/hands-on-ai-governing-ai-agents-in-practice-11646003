@@ -9,7 +9,10 @@ from pydantic import BaseModel, Field
 # Create a shared vocabulary for risk that both humans and systems 
 # can understand in the form of an Enum
 # ---------------------------------------------------------------------------
-
+class RiskLevel(str, Enum):
+    low="low"
+    medium="medium"
+    high="high"
 
 #defines what data an agent can touch, separated into read and write access
 class DataAccess(BaseModel):

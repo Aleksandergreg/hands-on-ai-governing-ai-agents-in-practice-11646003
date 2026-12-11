@@ -1,0 +1,3 @@
+{"ts": "2026-12-11T12:25:45.575471+00:00", "run_id": "d74d4322-02a7-4ecf-a7f1-2bb560d1acea", "event_type": "run_started", "agent_name": "Shopping Assistant Agent", "input_file": "01_02-b/data/shopping_notes.txt", "output_file": "01_02-b/out/shopping_summary.json"}
+{"ts": "2026-12-11T12:26:00.108007+00:00", "run_id": "d74d4322-02a7-4ecf-a7f1-2bb560d1acea", "event_type": "output_validated", "schema": "AgentSummaryOutput", "output_file": "01_02-b/out/shopping_summary.json", "key_needs_count": 0}
+{"ts": "2026-12-11T12:26:00.108237+00:00", "run_id": "d74d4322-02a7-4ecf-a7f1-2bb560d1acea", "event_type": "run_completed", "agent_name": "Shopping Assistant Agent", "status": "ok"}
