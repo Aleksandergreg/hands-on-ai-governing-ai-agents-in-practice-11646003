@@ -8,7 +8,7 @@ from typing import Any
 # TODO:  
 # Create a unique identifier for each execution called RUN_ID
 # ---------------------------------------------------------------------------
-
+RUN_ID = str(uuid.uuid4())
 
 def utc_now_iso() -> str:
     return datetime.now(timezone.utc).isoformat()

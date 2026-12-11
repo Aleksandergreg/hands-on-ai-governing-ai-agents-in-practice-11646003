@@ -128,10 +128,10 @@ async def main() -> None:
     # writes the summary to JSON OUTPUT_PATH, and adds the created_at timestamp.
     # ---------------------------------------------------------------------------
     prompt = (
-        #TODO: READ
+        f"Read the shopping notes at {INPUT_PATH}"
         "Extract the budget (if present), list key needs as short items, and write a JSON summary to: "
-        #TODO: WRITE
-        #TODO: TIMESTAMP
+        f"{OUTPUT_PATH}."
+        f'Set created_at to "{created_at}".'
         "Return the JSON."
     )
 

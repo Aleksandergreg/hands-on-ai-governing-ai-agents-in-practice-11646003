@@ -28,7 +28,12 @@ from pydantic import BaseModel, ValidationError
 # TODO: 
 # Import the observability module and the required functions.
 # ---------------------------------------------------------------------------
-
+from observability import(
+    RUN_ID,
+    log_event,
+    ensure_dirs,
+    summarize_run
+)
 # ---------------------------------------------------------------------------
 # Env + Client
 # ---------------------------------------------------------------------------
